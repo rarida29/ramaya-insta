@@ -2,21 +2,19 @@
 
 Statut : validé. Mis à jour le 17 décembre : le Reel « 2027 » est publié le 17, deux Reels (Omra « entre sœurs » le 24, Maroc « sans rien décider » le 26) remplacent le carrousel Maroc, déplacé au 29 décembre.
 
-## Mardi 22 décembre, 18 h 30 — Carrousel Omra (dossier 2026-12-22_carrousel_omra-mars, 6 images)
+## Mardi 22 décembre, 18 h 30 — Carrousel Omra « entre sœurs » (dossier 2026-12-22_carrousel_omra-soeurs, 6 images)
 
 Légende :
 
-Tu rêves de faire ta Omra, mais pas seule… et pas dans un groupe de 40 personnes ? 🤍
+Ta Omra, entre sœurs. 🤍
 
-Du 17 au 26 mars, je pars avec un petit groupe de femmes, 12 au plus. Une guide religieuse t'accompagne pour la préparation et pour chaque étape des rites. Le vol, le visa, les hôtels proches du Haram et les transferts sont organisés pour toi. Et moi, je suis là du premier message jusqu'au retour.
+On ne part pas entre inconnues : on fait connaissance avant le départ, on se prépare ensemble à Médine avec la guide, puis on accomplit la Omra côte à côte, à chaque étape. Personne n'avance seule, personne n'est laissée derrière. Et le dernier soir, on met des mots sur ce que ce voyage a apporté à chacune.
 
-Et oui : c'est possible sans mahram, au sein d'un groupe organisé.
-
-Dès 1 590 € par personne, vol compris. Départ confirmé à partir de 6 inscrites.
+Du 17 au 26 mars, un petit groupe de 12 femmes au plus. Départ de Paris, dès 1 590 € par personne, vol compris. Possible sans mahram, au sein d'un groupe organisé. Départ confirmé à partir de 6 inscrites.
 
 👉 Écris-moi « OMRA » en message privé, je t'envoie le programme jour par jour.
 
-#omra #omraentrefemmes #omra2027 #voyageentrefemmes #ramayavoyages
+#omra #omraentrefemmes #omra2027 #soeurs #ramayavoyages
 
 ## Jeudi 24 décembre, 12 h 30 — Carrousel Maroc (dossier 2026-12-29_carrousel_maroc-sans-decider, 6 images)
 
