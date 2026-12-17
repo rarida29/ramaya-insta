@@ -1,6 +1,6 @@
 # Semaine du 21 décembre 2026 — publications Instagram
 
-Statut : validé. Mis à jour le 17 décembre : le Reel « 2027 » est publié le 17, deux Reels (Maroc le 24, Omra le 26) remplacent le carrousel Maroc, déplacé au 29 décembre.
+Statut : validé. Mis à jour le 17 décembre : le Reel « 2027 » est publié le 17, deux Reels (Omra « entre sœurs » le 24, Maroc « sans rien décider » le 26) remplacent le carrousel Maroc, déplacé au 29 décembre.
 
 ## Mardi 22 décembre, 18 h 30 — Carrousel Omra (dossier 2026-12-22_carrousel_omra-mars, 6 images)
 
