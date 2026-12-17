@@ -14,3 +14,5 @@ Statuts : prévue · programmée · à publier à la main · publiée.
 | 2026-12-10 | Reel | Ouverture des inscriptions Omra de janvier | (publié depuis l'application) | publiée | |
 
 Rythme à partir du 21 décembre 2026 : 2 Reels (publiés à la main, avec musique) et 1 carrousel (publié automatiquement) par semaine.
+
+Règle : pas de prix dans la vidéo des Reels (seulement dans la légende) ; le prix reste sur la dernière image des carrousels.
