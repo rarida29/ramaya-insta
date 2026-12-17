@@ -2,7 +2,7 @@
 
 Statut : en attente de validation par Rarida.
 
-## Mardi 22 décembre, 18 h 30 — Carrousel Omra (dossier 2026-12-22-omra-mars, 6 images)
+## Mardi 22 décembre, 18 h 30 — Carrousel Omra (dossier 2026-12-22_carrousel_omra-mars, 6 images)
 
 Légende :
 
@@ -18,7 +18,7 @@ Dès 1 590 € par personne, vol compris. Départ confirmé à partir de 6 inscr
 
 #omra #omraentrefemmes #omra2027 #voyageentrefemmes #ramayavoyages
 
-## Jeudi 24 décembre, 12 h 30 — Carrousel Maroc (dossier 2026-12-24-maroc-sans-decider, 6 images)
+## Jeudi 24 décembre, 12 h 30 — Carrousel Maroc (dossier 2026-12-24_carrousel_maroc-sans-decider, 6 images)
 
 Légende :
 
@@ -34,7 +34,7 @@ Et dis-moi en commentaire : c'est quoi, la décision que tu aimerais ne plus jam
 
 #voyageentrefemmes #chargementale #maroc #marrakech #essaouira #ramayavoyages
 
-## Samedi 26 décembre, 10 h 30 — Reel « 2027 » (dossier 2026-12-26-reel-2027, vidéo 17 s)
+## Samedi 26 décembre, 10 h 30 — Reel « 2027 » (dossier 2026-12-26_reel_2027-omra-maroc, vidéo 17 s)
 
 Légende :
 
